@@ -28,6 +28,5 @@ These projects focus on building practical skills using core Python concepts suc
 ## 🛠️ Technologies Used
 - Python 3
 - Standard Python Libraries
-- Basic Command Line Interface (CLI)
 
 ---
